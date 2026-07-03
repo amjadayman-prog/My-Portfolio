@@ -8,5 +8,10 @@ window.onscroll = function(){
     }else{
         header.classList.remove("active")
     }
+}
 
+let nav_links = document.getElementById("links");
+
+function Open_close_Menu(){
+    nav_links.classList.toggle("active")
 }
